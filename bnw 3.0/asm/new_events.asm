@@ -53,13 +53,13 @@ NewEventScriptFreespace_1:
 ; Written by Khaos (IAmUrza) 2026-07-17
 ; -----------------------------------------------------------------------------
 
-org $C45283	
+org $C4528C	
     dl GogoNPC1Hook-NewEventBase		; change set_npc_event jump for conductor #1
 
-org $C4528C
+org $C45295
     dl GogoNPC2Hook-NewEventBase		; change set_npc_event jump for conductor #2
 
-org $C45295
+org $C4529E
     dl GogoNPC3Hook-NewEventBase		; change set_npc_event jump for conductor #3
 
 org $CB7DC4
