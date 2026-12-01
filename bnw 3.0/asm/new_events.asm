@@ -96,8 +96,10 @@ GogoNPCRoomHook:
     db $FE			        	; return
 NewEventScriptFreespace_2:
 
+; -----------------------------------------------------------------------------
 ; “Banon riding chocobo” pose is missing
 ; This prevents the bug and gives the player fun dialog
+; -----------------------------------------------------------------------------
 
 org $CC3336							; Hook to new code if you say 'yes' and hire a Chocobo
 	dl BanonCheck-NewEventBase
@@ -410,5 +412,73 @@ GenericFC:
 	db $4B,$6D,$0A					; Display caption $0A6D (Generic)
 	db $FE							; RTS
 NewEventScriptFreespace_5:
+
+; -----------------------------------------------------------------------------
+; Entombs the Mog NPC in the wall to act as a Eulogy for Mig
+; This is done because inserting a new NPC shifts the whole bank and it's literally the worst
+; -----------------------------------------------------------------------------
+
+org $C42531
+	db $04							; Update NPC data for Mog so he does not face the party
+
+org $CC3974							; hook when you speak to Mog in WoR
+	db $C0,$27,$01					; always branch
+	dl NewEventScriptFreespace_5-NewEventBase
+
+org $CC397A	
+MogNoIntro:
+
+org $CC3A40
+	db $B2							; Call "entomb mog" Subroutine [Overwrites NPC hide/disabling code]
+	dl EntombMog1-NewEventBase
+	db $FD							; NOP
+
+org $CC3A4C
+MogIntro:							; Continue Mog recruit event with Mog introduction
+
+org $CC3AEA
+	db $B2							; Call "entomb mog" Subroutine [Overwrites NPC hide/disabling code]
+	dl EntombMog1-NewEventBase
+	db $FD							; NOP
+
+org NewEventScriptFreespace_5
+	db $C0,$FA,$82					; branch if mog is recruited
+	dl Eulogy-NewEventBase
+	db $C0,$9F,$02					; branch if you haven't met Mog in WoB [Displaced]
+	dl MogIntro-NewEventBase
+	db $C0,$27,$01					; always branch
+	dl MogNoIntro-NewEventBase
+EntombMog1:
+	db $78,$10						; Enable ability to pass through other objects for object $10 (NPC $10)
+	db $10,$83						; Begin action queue for character $10 (NPC $10), 3 bytes long (Wait until complete)
+		db $C4						; Set vehicle/entity's event speed to faster
+		db $88						; Move vehicle/entity up 3 tiles
+		db $FF						; End queue
+EntombMog2:
+	db $10,$83						; Begin action queue for character $10 (NPC $10), 3 bytes long (Wait until complete)
+		db $80						; Move vehicle/entity up 1 tile
+		db $00						; Do vehicle/entity graphical action $00 (needed for invisible sprite)
+		db $FF						; End queue
+	db $37,$10,$65					; Assign graphics $65 (no graphics) to object $10  (invisible sprite)
+	db $FE							; return		
+Map44dEntry:
+	db $C0,$FA,$82					; branch if Mog is recruited
+	dl EntombMog2-NewEventBase
+	db $FE							; return	
+NewEventScriptFreespace_6:
+
+org $D1FA84
+	dl Map44dEntry-NewEventBase		; Update map 44d entry pointer
+
+org $CB84A3							; Unused event space
+Eulogy:
+  db $4B,$7A,$42,$FE				; Display transparent caption #634: Mig eulogy
+
+; -----------------------------------------------------------------------------
+; Moogle Charm removal
+; -----------------------------------------------------------------------------
+
+org $ED8676							; Treasure data: Moogle Charm coordinates
+  db $2B							; Move trigger up into wall (unreachable)
 
 warnpc $CB8AE3
