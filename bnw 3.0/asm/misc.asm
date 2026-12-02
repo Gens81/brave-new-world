@@ -947,10 +947,6 @@ ZombieHelper:
 org $D4F646
   incbin four-fiends.bin
 
-; Changes Beginner's Classroom Bouncer NPC and palette to be noticable to FF6 vets
-org $C421F8 : db $92
-org $C421FC : db $2E
-
 org $D85600 : db $02 ; Gives Spook Stick "Zombie Immunity"
 
 org $DDD21A : db $BA ; Kefka Tower half door fix
