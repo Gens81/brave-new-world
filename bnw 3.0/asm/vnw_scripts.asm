@@ -68,5 +68,5 @@ warnpc $ED5AC0
 ;Misc
 ;------------------------------------------------------------------
 
-org $CB8505
+org $CB8506
 	db $4B,$0A,$00					; Display a different, less jokey dialogue message for VNW as part of the Banon_chocobo fix
