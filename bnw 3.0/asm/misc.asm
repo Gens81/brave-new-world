@@ -874,6 +874,12 @@ org $CF2428	: db $31,$75    ;289  Moe         HP        30000
 org $CF2739	: db $08        ;313  Lv.8 Mage   Weakness  Dark
 org $CF2ADD	: db $01        ;342  Phantom     Innate    Float
 
+org $CF3470	: db $FF,$FF	;284  Dullahan		No steals (per printme)
+org $CF34CA	: db $E9,$FF	;306  Lv.1 Mage		Drop Potion (1/8) (per printme)
+org $CF34CE	: db $E9,$FF    ;307  Lv.5 Mage		Drop Potion (1/8) (per printme)
+org $CF350E	: db $E9,$FF    ;323  Lv.9 Mage		Drop Potion (1/8) (per printme)
+org $CF358E	: db $FF,$EB    ;355  Lv.6 Mage		Drop Tincture (7/8) (per printme)
+
 org $D86C17 : db $65 		; Allows Megalixir to properly cure Blind, Poison, Imp, and Petrify (per printme and item description)
 
 ; stop displaying required XP for next LV up in status menu once LV 50 is reached
