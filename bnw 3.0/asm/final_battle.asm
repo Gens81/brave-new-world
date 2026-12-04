@@ -40,14 +40,15 @@ org $CF2BD2 : db $10, $4C	; Fraud
 org $CF2BF2 : db $00, $4C	; Treachery
 
 ; Update monster data to have Sketches.
-org $CF45AE : db $BC, $E3	; Limbo		- Magnitude		/ Shockwave
-org $CF45B0 : db $BC, $6D	; Lust		- Magnitude		/ Avalanche
-org $CF45B2 : db $EB, $DF	; Gluttony	- Lifeshaver	/ Meteo
-org $CF45B4 : db $BA, $B3	; Wrath		- Snowball		/ Fireball
-org $CF45B6 : db $B6, $B4	; Greed		- Volt Array	/ Atomic Ray
+;										Rare Sketch		Common Sketch
+org $CF45AE : db $E3, $BC	; Limbo		- Shockwave		/ Magnitude
+org $CF45B0 : db $6D, $BC	; Lust		- Avalanche		/ Magnitude
+org $CF45B2 : db $DF, $EB	; Gluttony	- Meteo			/ Lifeshaver
+org $CF45B4 : db $B3, $BA	; Wrath		- Fireball		/ Snowball
+org $CF45B6 : db $B4, $B6	; Greed		- Atomic Ray	/ Volt Array
 org $CF45B8 : db $0F, $0F	; Heresy	- Flare			/ Flare
 org $CF45BA : db $EF, $EF	; Violence	- Special		/ Special
-org $CF45BC : db $91, $6A	; Fraud		- Holy Wind		/ Moonlight
+org $CF45BC : db $6A, $91	; Fraud		- Moonlight		/ Holy Wind
 org $CF45BE : db $15, $15	; Treachery	- Merton		/ Merton
 
 ; Update battle data to set proper VRAM maps, allowing the new monster sprites to show properly
