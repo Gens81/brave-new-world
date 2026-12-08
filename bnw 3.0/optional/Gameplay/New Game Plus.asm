@@ -356,10 +356,10 @@ org $CA0000 : EventBase:
 
 org $CC704F : ShadowJoins:
 
-assert read4($ED8DF6) == $C0884D4B    ; Checks that HireShadowHook hasn't moved in events.asm (4B 4D 88 C0)
+assert read4($ED8DF8) == $C0884D4B    ; Checks that HireShadowHook hasn't moved in events.asm (4B 4D 88 C0)
                                       ; If this breaks, HireShadowHook has probably moved, and the next org
                                       ; statement will need to be shifted accordingly (see events.asm)
-org $ED8DF6                 	  ; 51 bytes (original is 60 bytes)
+org $ED8DF8                 	  ; 51 bytes (original is 60 bytes)
   	db $B2,$1A,$F6,$00          ; Run subroutine to empty your party
     db $C0,$54,$80              ; jump to target if "After Meeting Ramuh" ($054==On)
     dl .refund-EventBase        ; ^ else continue
