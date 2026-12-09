@@ -420,7 +420,7 @@ Cover2: db "Cover Allies",$00
 Always: db "Always Hits",$00
 Counter: db "Counterattack",$00
 Genji: db "Dual-Wield",$00
-MPCrit: db "Mp Critical",$00
+MPCrit: db "MP Critical",$00
 Instakill: db "Insta-Kill",$00
 HighCrit: db "High Critical",$00
 AntiAir: db "Anti-Air",$00
