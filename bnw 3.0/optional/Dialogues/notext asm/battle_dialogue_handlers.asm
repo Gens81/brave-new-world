@@ -83,3 +83,10 @@ org $C1FDDE
 
 org $C1FDE0
   dw Open
+
+; ------------------------------------------------------------------------------
+; "Top Caption" Battle Dialog (minor tweak by Khaos)
+
+; Makes monster AI script command $F3 (display small battle caption) do nothing.
+org $C21D95
+	dw $1B9D			; was $1B66 [small battle caption code], now points to [next AI command]
