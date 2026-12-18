@@ -4397,14 +4397,17 @@ I owe you one, so I'm gonna screw up your opera!
 Impresario: What!?
 
 [caption #1227]
-Survivors of the West, attack!<EOP>
+The West survivors are attacking!<D><D>
+
 Ralse: Impossible!<E$0C><OP$12>
 
 [caption #1228]
-       Attack!<E$0C><OP$12>
+
+     Attack!<E$0C><OP$12>
 
 [caption #1229]
-       Halt!<E$08><OP$12>
+
+                           Halt!<E$08><OP$12>
 
 [caption #1230]
 <$75> Maria!<E$12><OP$12>
