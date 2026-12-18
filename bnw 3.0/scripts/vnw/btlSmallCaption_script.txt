@@ -107,7 +107,7 @@
 [caption #27]
  [This is madness!]<D>
  [This is blasphemy!]<D>
- [THIS <D>IS <D>OPERA!]<D>
+ [THIS! <D>IS! <D>OPERA!]<D>
 
 [caption #28]
  [Frankly, my dear_]<D>
@@ -124,7 +124,7 @@
  [Hasta la vista_ <D>baby!]<D>
 
 [caption #32]
-Ifrit: [I sense a kindred spirit_]<D>
+Ifrit: I sense a kindred spirit_<D>
 Ifrit: Ramuh? <D>Could it be_?<D>
 Shiva: Lay down your weapons.<D>
 Shiva: We shall do you no harm.<D>
