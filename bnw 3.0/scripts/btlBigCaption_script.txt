@@ -63,7 +63,7 @@ but he didn't charge.<P>
 Stole his clothes, too!<P>
 
 [caption #16]
-Give it up, Vargas!<P>
+[Give it up, Vargas!]<P>
 
 [caption #17]
 Vargas: Ah, <A$05>!<P>
@@ -797,16 +797,16 @@ Kefka: Ooh!<D> They're warm to
 the touch!<P>
 
 [caption #208]
-Hang on! We're coming to help!<D>
+[Hang on! We're coming to help!]<D>
 
 [caption #209]
-Hurry!<D>
+[Hurry!]<D>
 
 [caption #210]
-Get going!<D>
+[Get going!]<D>
 
 [caption #211]
-We've no time to lose!<D>
+[We've no time to lose!]<D>
 
 [caption #212]
 [Filthy humans_<P>
