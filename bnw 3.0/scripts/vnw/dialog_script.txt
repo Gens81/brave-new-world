@@ -22,28 +22,28 @@ Wedge: Relax. The slave crown on her head robs her of all conscious thought. <D>
 Wedge: We'll approach from the east. <D>Move out! <D12>
 
 [caption #5]
-    Long ago, the War of the Magi
-        reduced the world to a
+     Long ago, the War of the Magi
+         reduced the world to a
     scorched wasteland, and magic
-        simply ceased to exist. <E$FF><OP$12>
+          simply ceased to exist. <E$FF><OP$12>
 
 [caption #6]
-   A thousand years have passed.
-     Iron, gunpowder, and steam
-      engines have all emerged,
-     and high technology reigns_ <E$FF><OP$12>
+     A thousand years have passed.
+      Iron, gunpowder, and steam
+        engines have all emerged,
+      and high technology reigns_ <E$FF><OP$12>
 
 [caption #7]
-        But there are some who
-      would enslave the world by
-    reviving the dread destructive
-        force known as [magic]. <E$FF><OP$12>
+         But there are some who
+       would enslave the world by
+     reviving the dread destructive
+         force known as [magic]. <E$FF><OP$12>
 
 [caption #8]
-           Can it be that those
-     in power are on the verge of
-          repeating a senseless
-           and deadly mistake? <E$2A><OP$12>
+             Can it be that those
+      in power are on the verge of
+           repeating a senseless
+            and deadly mistake? <E$2A><OP$12>
 
 [caption #9]
 Banon: I'd rather walk.
@@ -76,7 +76,8 @@ We've got 'em trapped!
 We must defend the mines!
 
 [caption #19]
-Locked.
+
+     Locked.
 
 [caption #20]
 Girl: Where am I_?
@@ -185,7 +186,7 @@ Now we've got her!
 
 [caption #50]
 
-               Kupo_
+                      Kupo_
 
 [caption #51]
 <A1>: Moogles_? <D>Are you saying you want to help?
@@ -988,19 +989,19 @@ Banon: I've grown weary_ <D>allow me to rest a while.
 
 [caption #285]
 
-        Found 10000 GP
+     Found 10,000 GP
 
 [caption #286]
 
-        Found [X-Potion]
+     Found [X-Potion]
 
 [caption #287]
 
-        Found [X-Ether]
+     Found [X-Ether]
 
 [caption #288]
 
-        Found [Elixir]
+     Found [Elixir]
 
 [caption #289]
 We're a small organization now, but our membership is starting to soar.
@@ -1259,8 +1260,8 @@ This is an escort mission: Protect Banon at all costs.
 
 [caption #361]
 
-           <C> (Go Straight)
-    <C> (Go Left)      <C> (Go Right)
+                <C> (Go Straight)
+        <C> (Go Left)      <C> (Go Right)
 
 [caption #362]
 <A4>: Uh, <A1>_
@@ -1273,8 +1274,8 @@ This is an escort mission: Protect Banon at all costs.
 
 [caption #365]
 
-           <C> (Go Straight)
-    <C> (Go Left)
+                <C> (Go Straight)
+        <C> (Go Left)
 
 [caption #366]
 <A4> and <A0> race toward Narshe while protecting Banon_<EOP>
@@ -1679,7 +1680,7 @@ Impresario: A dragon is sitting on the stage!
 
 [caption #476]
 
-              Surprise!
+                    Surprise!
 
 [caption #477]
 Impresario: Thank you! Your fighting skills are much better than your acting skills!
@@ -2311,7 +2312,6 @@ Doing so will consume half a turn for one hand; changing both requires a full tu
 Kupo!<D> I learn Dances from the terrain I fight in. <D>Explore different areas to learn them all and unlock my full talent.
 
 [caption #633]
-
                  HERE LIES MIG
     [You kept the monsters away_
     and now you're gone forever]
@@ -2742,7 +2742,7 @@ I can't get used to Imperial troopers walking the streets of Maranda, but otherw
 Flowers are blooming in the garden, telling me spring is here.<EOP>
 How are you doing? I'm so worried. I wish I could fly to your side!<EOP>
 Rest, and know that I think about you constantly. Come back to me.
-                      Lola
+                              Lola
 
 [caption #763]
 I'd like to write her back, but I can't even pick up a pen.
@@ -3558,7 +3558,7 @@ Ninja: _
 <A3>: People call me <A3>_
 
 [caption #998]
-<A3>: Just need enough to feed my dog. <D>Say_ <D>1000 GP.
+<A3>: Just need enough to feed my dog. <D>Say_ <D>1,000 GP.
 <C> Yes
 <C> No
 
@@ -3788,7 +3788,7 @@ Hand's pointin' at the two.
 
 [caption #1066]
 
-    Wrong.
+     Wrong.
 
 [caption #1067]
 The time's always 11:58 here.
@@ -4126,7 +4126,7 @@ A wandering, gambling free spirit with nothing and everything to lose_
 [caption #1165]
 My Dear Maria,
 I want you for my wife. I'm coming for you.
-      The Wandering Gambler
+                  The Wandering Gambler
 
 [caption #1166]
 <A6>: We could easily reach the Empire if we had an airship.<EOP>
@@ -4273,7 +4273,7 @@ Though promises of perennial love yet sing here in my heart?]<EOP>
 Were you only here to quiet my fear_ O speak! Guide me anew.]<EOP>
 (Climb the stairs to the balcony high atop the castle. Raise the flowers to the stars.)<EOP>
 (Hurry! You have just moments before the second verse!
-      -The Impresario)
+                  -The Impresario)
 
 [caption #1206]
 <A1>: Good luck!
@@ -4368,7 +4368,7 @@ Chancellor: Leave the past behind. Our kingdom is adopting the spirit of the Eas
 <A1>: You were wonderful, <A6>.
 
 [caption #1223]
-    Dancho,
+Dancho,
 I owe you one, so I'm gonna screw up your opera!
                               -Ultros
 
@@ -4639,7 +4639,7 @@ Need a drink?
 
 [caption #1303]
 
-    Locked_
+     Locked_
 
 [caption #1304]
 Can't open during flight.
@@ -5167,15 +5167,15 @@ Maduin: How can we know for sure unless we try for ourselves?
 
 [caption #1457]
 
-     How do we know_
+              How do we know_
 
 [caption #1458]
 
-        unless we_
+                   unless we_
 
 [caption #1459]
 
-       try for ourselves_?
+             try for ourselves_?
 
 [caption #1460]
 Maduin: I've given her a name_<EOP>
@@ -5184,7 +5184,7 @@ Maduin: It's <A0>. Beautiful, isn't it?
 
 [caption #1461]
 
-      Two years later_
+     Two years later_
 
 [caption #1462]
 [Damn these humans_]<EOP>
@@ -5316,31 +5316,31 @@ Maduin: Madonna!
 
 [caption #1497]
 
-       7 dragons left <OP$12><E$08>
+                7 dragons left <OP$12><E$08>
 
 [caption #1498]
 
-       6 dragons left <OP$12><E$08>
+                6 dragons left <OP$12><E$08>
 
 [caption #1499]
 
-       5 dragons left <OP$12><E$08>
+                5 dragons left <OP$12><E$08>
 
 [caption #1500]
 
-       4 dragons left <OP$12><E$08>
+                4 dragons left <OP$12><E$08>
 
 [caption #1501]
 
-       3 dragons left <OP$12><E$08>
+                3 dragons left <OP$12><E$08>
 
 [caption #1502]
 
-       2 dragons left <OP$12><E$08>
+                2 dragons left <OP$12><E$08>
 
 [caption #1503]
 
-       1 dragon left <OP$12><E$08>
+                1 dragon left <OP$12><E$08>
 
 [caption #1504]
 
@@ -5348,9 +5348,9 @@ Maduin: Madonna!
 
 [caption #1505]
 
-      Broke the dragon seal!<EOP>
+           Broke the dragon seal!<EOP>
 
-   Got the magicite [Ragnarok]
+       Got the magicite [Ragnarok]
 
 [caption #1506]
 Duncan: Look out! Move! <D>*cough* <D>*wheeze*<EOP>
@@ -5379,7 +5379,7 @@ Duncan: It is now time to complete your training, <A5>!
 
 [caption #1514]
 
-    Blitz skill mastered!
+     Blitz skill mastered!
 
 [caption #1515]
 Duncan: Go! Give Kefka the boot!
@@ -5430,7 +5430,7 @@ Take the magicite?
 
 [caption #1525]
 
-   Got the magicite [Terrato]
+     Got the magicite [Terrato]
 
 [caption #1526]
 Ungh_
@@ -5569,7 +5569,7 @@ The Imperial troopers are gone.
 
 [caption #1568]
 Someone broke into the Magitek Research Facility and raised a ruckus! I ran in and grabbed this glowing stone.<EOP>
-For 3000 GP, it's yours.
+For 3,000 GP, it's yours.
 <C> Yes
 <C> No
 
@@ -5583,7 +5583,7 @@ Sorry pal, but I'm fresh outta magic rock. I hear some nutbar north of Kohlingen
 
 [caption #1571]
 
-    Got the magicite [Seraph]
+     Got the magicite [Seraph]
 
 [caption #1572]
 The Empire strings up anyone who opposes it.
@@ -5785,7 +5785,7 @@ Arvis: Good luck!
 
 [caption #1633]
 
-      [_and STAY out!]
+     [_and STAY out!]
 
 [caption #1634]
 <A0>: Let's get this over with.
@@ -5872,7 +5872,7 @@ Julian: I managed to improve the efficiency of your crossbow by 50%! Here, I dre
 
 [caption #1660]
 
-    Found a pile of ninja gear!
+     Found a pile of ninja gear!
 
 [caption #1661]
 
@@ -5906,7 +5906,7 @@ Cid: You're awake at last.
 
 [caption #1671]
 
-               *splat* <D><D><D>
+                      *splat* <D><D><D>
 
 [caption #1672]
 <A9>: The biggest secret to gambling is to hold nothing sacred. Do that, and you'll always come out on top.
@@ -5978,7 +5978,7 @@ You win_ but you'll never find the treasure I buried here!
 
 [caption #1693]
 
-    There's something here_
+     There's something here_
 
 [caption #1694]
 <A4>: That barrier must be generated by the Warring Triad_ <D>it's just like the one that guarded the esper world.<EOP>
@@ -6131,7 +6131,7 @@ Wolf: Hold still, damn you!
 
 [caption #1741]
 
-      Got [Goggles]
+     Got [Goggles]
 
 [caption #1742]
 
@@ -6213,7 +6213,8 @@ And now_ <D> I'm_ <D>gonna join your party!
 Kupo!
 
 [caption #1763]
-Locked_
+
+     Locked_
 
 [caption #1764]
 
@@ -6791,7 +6792,7 @@ Have you talked to old man <A7>? Make friends with him and the innkeeper may be 
 The innkeeper hates outsiders.
 
 [caption #1935]
-1500 GP if you wanna stay.
+1,500 GP if you wanna stay.
 <C> [Okay_]
 <C> [_no thanks.]
 
@@ -7556,7 +7557,7 @@ Kefka: You vicious, arrogant, back-stabbing, worthless, conniving <D>little <D>b
 I hate <D>hate <D>hate_<EOP>
 hate hate hate hate hate hate hate hate hate hate hate hate hate hate hate hate hate hate hate hate hate hate hate hate hate hate hate hate<EOP>
 
-      HATE YOU!
+     HATE YOU!
 
 [caption #2149]
 Kefka: Goddesses, you were born to fight! Now is the time! Show your power!
@@ -7759,7 +7760,7 @@ Cid: One by one, they threw themselves from the northern cliffs_
 [caption #2199]
 You must leave this island. Somewhere out there, your friends are waiting for you.<EOP>
 There are stairs behind the stove. Down there you will find your road to freedom.
-           Love, Granddad
+                  Love, Granddad
 
 [caption #2200]
 Thank you so much for your help.<EOP>
@@ -7931,7 +7932,7 @@ I got some treasure, but it'll cost ya, say_ 32,768 GP.
 
 [caption #2248]
 
-   Got the magicite [Alexandr]
+     Got the magicite [Alexandr]
 
 [caption #2249]
 No use talking to them. They've sold their souls to Kefka. <D>Probably their minds, too.<EOP>
@@ -7940,7 +7941,7 @@ We tried to steal it, but the whole tower's warded, makes your weapons so heavy 
 
 [caption #2250]
    Master Kefka's treasure_
-      Return it_ now_!
+     Return it_ now_!
 
 [caption #2251]
 Someone's coming!
@@ -7950,7 +7951,7 @@ Y-you're gonna have to fight your way in here!
 
 [caption #2253]
 
-               Wait!
+     Wait!
 
 [caption #2254]
 <OP$18><A0>!
@@ -8015,7 +8016,7 @@ Mama! Are you okay?
 [caption #2272]
 Thanks for scaring Phunbaba away! Here, he dropped this during the fight.<EOP>
 
-    Got the magicite [Palidor]
+     Got the magicite [Palidor]
 
 [caption #2273]
 Mama_ are you all right?
@@ -8174,8 +8175,8 @@ Katarin: We'll be okay. Just make sure these kids will have a world to grow up i
 It's heading this way! Protect the kids!
 
 [caption #2321]
-      Papa!
-      Mama!
+     Papa!
+     Mama!
 
 [caption #2322]
 We live here in constant fear of Kefka finding us.
@@ -8202,7 +8203,7 @@ I wonder what's down there_?
 
 [caption #2329]
 
-    Got the magicite [Fenrir]
+     Got the magicite [Fenrir]
 
 [caption #2330]
 _
@@ -8366,7 +8367,7 @@ Ziegfried: I'll go in first and clear out all the monsters.
 
 [caption #2379]
 
-    Come on, let's go! <D4>
+     Come on, let's go! <D4>
 
 [caption #2380]
 Gerad: You all right? You almost died there. <D>Hang on a bit longer, okay?
@@ -8461,7 +8462,7 @@ No more Returners, no more Empire_ seems we need to decide on our own what to fi
 It's an esper attack! <D>Let's show them some of OUR esper magic!
 
 [caption #2405]
-A thousand years ago, a battle was waged here_
+<OP$18>A thousand years ago, a battle was waged here_
 
 [caption #2406]
 Odin is our only remaining esper!
@@ -8472,16 +8473,16 @@ Have his wounds healed?
 We're out of options. <D>This battle is in Odin's hands now.
 
 [caption #2408]
-A castle ruined during the War of the Magi_
+<OP$18>A castle ruined during the War of the Magi_
 
 [caption #2409]
 Odin: You are_ <D>quite skilled.
 
 [caption #2410]
-Legend tells of a great battle between Odin and a powerful sorcerer that took place in the main hall of the castle_
+<OP$18>Legend tells of a great battle between Odin and a powerful sorcerer that took place in the main hall of the castle_
 
 [caption #2411]
-It's the Queen's Diary_<EOP>
+<OP$18>It's the Queen's Diary_<EOP>
 [I realize, now, that I am in love with Odin. <D>This breaks every rule of our society.]<EOP>
 [Yet, my heart longs for this noble, elegant man. <D>After the fighting is over I'm going to bare my soul to him.]
 
@@ -8489,30 +8490,30 @@ It's the Queen's Diary_<EOP>
 <A0>: Love between a human and an esper_
 
 [caption #2413]
-Even the Queen was turned to stone_
+<OP$18>Even the Queen was turned to stone_
 
 [caption #2414]
-A tear fell_ <D>from the statue_?
+<OP$18>A tear fell_ <D>from the statue_?
 
 [caption #2415]
 
-    The cracked stone begins
-              to glow_<EOP>
+         The cracked stone begins
+                     to glow_<EOP>
 
-    _and restores the magicite
-                [Odin]
+       _and restores the magicite
+                      [Odin]
 
 [caption #2416]
 
-        Odin turned into a
-    cracked magicite shard_
+             Odin turned into a
+         cracked magicite shard_
 
 [caption #2417]
 
      _to the death! <D4>
 
 [caption #2418]
-400 GP/night.
+400 GP a night.
 <C> Yes
 <C> No
 
@@ -8823,95 +8824,95 @@ Daryl: I'll be known as the woman who flew closest to the stars!
 
 [caption #2500]
 
-                    v
+                          v
 
 [caption #2501]
 
-                    z
+                          z
 
 [caption #2502]
 
-                    a
+                          a
 
 [caption #2503]
 
-                    h
+                          h
 
 [caption #2504]
 
-                    e
+                          e
 
 [caption #2505]
 
-                    t
+                          t
 
 [caption #2506]
 
-                    e
+                          e
 
 [caption #2507]
 
-                    l
+                          l
 
 [caption #2508]
 
-                    a
+                          a
 
 [caption #2509]
 
-                    m
+                          m
 
 [caption #2510]
 
-                    b
+                          b
 
 [caption #2511]
 
-                    i
+                          i
 
 [caption #2512]
 
-                    y
+                          y
 
 [caption #2513]
 
-                    e
+                          e
 
 [caption #2514]
 
-                    m
+                          m
 
 [caption #2515]
 
-                    o
+                          o
 
 [caption #2516]
 
-                    i
+                          i
 
 [caption #2517]
 
-                    m
+                          m
 
 [caption #2518]
 
-                    e
+                          e
 
 [caption #2519]
 
-                    m
+                          m
 
 [caption #2520]
 
-                    _
+                          _
 
 [caption #2521]
 
-                    _
+                          _
 
 [caption #2522]
 
-                    _
+                          _
 
 [caption #2523]
 It's blank. Carve something?
@@ -8922,27 +8923,27 @@ It's blank. Carve something?
 Nothing appropriate comes to mind_
 
 [caption #2525]
-A single letter is carved_
+<OP$18>A single letter is carved_
 
 [caption #2526]
 
-                    I
+                          I
 
 [caption #2527]
 
-                    E
+                          E
 
 [caption #2528]
 
-                    N
+                          N
 
 [caption #2529]
 
-                    X
+                          X
 
 [caption #2530]
 
-        Got [Daryl's Soul]
+               Got [Daryl's Soul]
 
 [caption #2531]
 Your own past can be your worst enemy. Friends_ family_ gotta
@@ -9087,24 +9088,26 @@ Thy beloved, whom thou didst believe to be in Mobliz, passed away some time ago.
 We humans have a tendency to allow the past to destroy our lives. I implore thee not to let this happen.<EOP>
 It is time to look forward, to rediscover love, and embrace the beauty of life.<EOP>
 You have so much of life left to live_
-            <A2>
+                              <A2>
 
 [caption #2568]
-Locked!
+
+     Locked!
 
 [caption #2569]
 Hmm_<EOP>
 [Machines Anyone Can Use]
 [Machinery For Dummies]
 [Cure Mechanical Ineptitude in Six Easy Steps]<EOP>
-Found machinery manuals_
+
+     Found machinery manuals_
 
 [caption #2570]
 <A2>: Stop! That's private!
 
 [caption #2571]
 
-    Found a key!
+     Found a key!
 
 [caption #2572]
 Shrouded in filthy rags_
@@ -9193,7 +9196,7 @@ Nobody wants to feel like a fifth wheel, I suppose_
 
 [caption #2597]
 
-   Later that day_ <E$FF><OP$12>
+     Later that day_ <E$FF><OP$12>
 
 [caption #2598]
 Herbalist: Don't think it's gonna work with all those cracks. Nope, nuh-uh! Too bad, really_
@@ -9275,7 +9278,7 @@ I can tell that you wish to put a stop to the madness. <D>Allow me to assist you
 
 [caption #2617]
 
-    Got the magicite [Tritoch]
+     Got the magicite [Tritoch]
 
 [caption #2618]
 There's an opening in the cliff. Hop into it?
@@ -9446,10 +9449,10 @@ Are you ready?
 <A8>: He came to us hurt_ <D>but Uncle <A1> says he'll be back to ripping out lungs in no time!
 
 [caption #2666]
-<A7>: We found him injured, but I expect he'll make a full recovery. <D><A8> is keeping an eye on him.
+<A7>: We found him injured, <D>but I expect he'll make a full recovery. <D><A8> is keeping an eye on him.
 
 [caption #2667]
-<A1>: We found him pretty roughed up, but I was able to treat his wounds. <D>He'll be back in action in no time.
+<A1>: We found him pretty roughed up, <D>but I was able to treat his wounds. <D>He'll be back in action in no time.
 
 [caption #2668]
 <OP$18>We found him in Thamasa. <D>He's hurt, but he'll recover.
@@ -9496,37 +9499,37 @@ Nobody has seen or heard from Owzer in weeks. I wonder what's happened to him?
 
 [caption #2682]
 
-    A still-life of flowers.<EOP>
+     A still-life of flowers.<EOP>
 
-    It gives you peace of mind_
+     It gives you peace of mind_
 
 [caption #2683]
 
-    It's an urn.
+     It's an urn.
 
 [caption #2684]
 
-   Looks like a treasure chest.
+     Looks like a treasure chest.
 
 [caption #2685]
 
-    Nice lamps.
+     Nice lamps.
 
 [caption #2686]
 
-    This looks ancient.
+     This looks ancient.
 
 [caption #2687]
 
-    Some armor.
+     Some armor.
 
 [caption #2688]
 
-   Emperor Gestahl's portrait.
+     Emperor Gestahl's portrait.
 
 [caption #2689]
 
-    Picture of a lady.
+     Picture of a lady.
 
 [caption #2690]
 The house to the north belongs to Owzer. He's a collector of fine artwork.
@@ -9566,11 +9569,11 @@ Apocalyptic art is all the rage these days.
 
 [caption #2701]
 
-   Looks awfully familiar_
+     Looks awfully familiar_
 
 [caption #2702]
 
-            Get_ OUT! <D6>
+                    Get_ OUT! <D6>
 
 [caption #2703]
 
@@ -9612,7 +9615,7 @@ I will kill any man who tries to take her from me!
 
 [caption #2711]
 
-    The diary ends here_
+     The diary ends here_
 
 [caption #2712]
 Owzer: <A8>_ please, come back soon_
@@ -9691,7 +9694,7 @@ Doom Gaze can't restore his health after battle. Just keep fighting him, and in 
 
 [caption #2732]
 
-    Got the magicite [Starlet]
+     Got the magicite [Starlet]
 
 [caption #2733]
 
@@ -9740,7 +9743,7 @@ Kefka: _and now the fun can really begin!
 
 [caption #2747]
 
-    Not enough GP_
+     Not enough GP_
 
 [caption #2748]
 <A6>: What do we do?<EOP>
@@ -9776,7 +9779,7 @@ Owzer: Thank you, my dear_<EOP>
 
 [caption #2755]
 
-   Got the magicite [Zoneseek]
+     Got the magicite [Zoneseek]
 
 [caption #2756]
 Scarlet: My beloved_ <D>we'll always be together_ <E$08><OP$12>
@@ -9915,7 +9918,7 @@ Scarlet: We'll always be <D>at your side. <E$05><OP$12>
 
 [caption #2798]
 
-   Got the magicite [Crusader]
+     Got the magicite [Crusader]
 
 [caption #2799]
 [Remember this pattern in the next car.]  -dev team
@@ -10081,11 +10084,12 @@ Old Man: Got it? Where the mountains form a star!
 H_ <D>a_ <D>p_ <D>p_ <D>y_
 
 [caption #2840]
-_not enough GP.
+
+     Not enough GP_
 
 [caption #2841]
 
-       Party fully restored!
+            Party fully restored!
 
 [caption #2842]
 Gungho: First time I've been back in a while, and the village looks trashed. What on earth happened?
@@ -10281,7 +10285,7 @@ Gungho: Eh? <D>Oh, they're fine_
 
 [caption #2898]
 
-            That evening_
+     That evening_
 
 [caption #2899]
 <A7>: There I was, in a cave that seemed endless. Then, before I knew it, Hidon appeared before me!
@@ -10289,11 +10293,11 @@ Gungho: Eh? <D>Oh, they're fine_
 [caption #2900]
 <A7>: I looked him straight in the eye, lifted my staff, and let him have it!<EOP>
 
-    G'Pow!<EOP>
+     G'Pow!<EOP>
 
-    Thwack!<EOP>
+     Thwack!<EOP>
 
-    Biff!<EOP>
+     Biff!<EOP>
 Gungho: _biff?
 
 [caption #2901]
@@ -10486,7 +10490,7 @@ Stay for 250 GP?
 
 [caption #2955]
 
-   Choose a scenario_ <D>kupo!
+     Choose a scenario_ <D>kupo!
 
 [caption #2956]
 We're going in!
@@ -10503,7 +10507,7 @@ Chocobo ride for 150 GP.
 
 [caption #2959]
 
-    Monster-in-a-box! <D4>
+     Monster-in-a-box! <D4>
 
 [caption #2960]
 Use the crane?
@@ -10515,8 +10519,8 @@ Use the crane?
 
 [caption #2962]
 
-     Lasciate ogne speranza,
-           voi ch'intrate_
+          Lasciate ogne speranza,
+                voi ch'intrate_
 
 [caption #2963]
 <A0>: General Leo_ I think I understand what you were trying to say.
@@ -10553,7 +10557,7 @@ A piece of magicite fell out of Doom Gaze!
 
 [caption #2974]
 
-   Got the magicite [Bahamut]
+     Got the magicite [Bahamut]
 
 [caption #2975]
 <A4>: It's time to take the fight to Kefka!
@@ -10584,7 +10588,7 @@ A piece of magicite fell out of Doom Gaze!
 
 [caption #2984]
 
-     Welcome, friends.
+              Welcome, friends.
 
 [caption #2985]
 Kefka: I knew you would come, so I've done my very best to prepare suitable entertainment.
@@ -10744,15 +10748,15 @@ Kefka: I, Kefka, will knock you all down!
 
 [caption #3035]
 
-         The password_ <E$0A><OP$12>
+               The password_ <E$0A><OP$12>
 
 [caption #3036]
 
-          _is ***. <E$08><OP$12>
+                 _is ***. <E$08><OP$12>
 
 [caption #3037]
 
-     Got it? It's ***. <E$08><OP$12>
+            Got it? It's ***. <E$08><OP$12>
 
 [caption #3038]
 <A6>: Ugh_ <E$08><OP$12>
